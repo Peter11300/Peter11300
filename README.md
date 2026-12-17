@@ -8,16 +8,8 @@
 
 ---
 
-#### Projects · 作品
+#### Featured · 作品
 
 - **[LyricsMarquee](https://github.com/Peter11300/LyricsMarquee)** · `Windows` `macOS` `Electron`<br />
-  Transparent floating & full-screen desktop lyrics with automatic YouTube MV sync.<br />
-  <sub>跨平台桌面動態歌詞，支援 Spotify、YouTube、Apple Music 與 MV 時間軸自動對齊（另提供 [Homebrew Tap](https://github.com/Peter11300/homebrew-tap)）。</sub>
-
-- **[OnlineReceiptOCR](https://github.com/Peter11300/OnlineReceiptOCR)** · `.NET` `C#`<br />
-  Receipt & invoice OCR parsing library.<br />
-  <sub>發票與收據欄位辨識解析工具。</sub>
-
-- **[SQL-Command-Builder](https://github.com/Peter11300/SQL-Command-Builder)** · `Windows` `C#`<br />
-  Generate SQL DDL & stored procedures from Excel specs.<br />
-  <sub>從 Excel 規格表自動產生 SQL 指令。</sub>
+  Cross-platform desktop lyrics for Spotify, YouTube, YouTube Music & Apple Music, with automatic MV sync.<br />
+  <sub>免費跨平台桌面動態歌詞，支援多行／全螢幕顯示與 YouTube MV 時間軸自動對齊（macOS 支援 <a href="https://github.com/Peter11300/homebrew-tap">Homebrew</a> 安裝）。</sub>
