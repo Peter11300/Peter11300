@@ -12,4 +12,12 @@
 
 - **[LyricsMarquee](https://github.com/Peter11300/LyricsMarquee)** · `Windows` `macOS` `Electron`<br />
   Cross-platform desktop lyrics for Spotify, YouTube, YouTube Music & Apple Music, with automatic MV sync.<br />
-  <sub>免費跨平台桌面動態歌詞，支援多行／全螢幕顯示與 YouTube MV 時間軸自動對齊（macOS 支援 <a href="https://github.com/Peter11300/homebrew-tap">Homebrew</a> 安裝）。</sub>
+  <sub>免費跨平台桌面動態歌詞，支援多行／全螢幕顯示與 YouTube MV 時間軸自動對齊 · <a href="https://peter11300.github.io/LyricsMarquee/">官網</a> · <a href="https://github.com/Peter11300/homebrew-tap">Homebrew</a></sub>
+
+- **[InDocument-oss](https://github.com/Peter11300/InDocument-oss)** · `Next.js` `PostgreSQL` `Gemini Vision`<br />
+  Open-source accounts payable & Taiwan e-invoice OCR system for independent restaurants and SMBs.<br />
+  <sub>給台灣餐飲業與小型門市的開源應付帳款看板＋拍照自動建單系統 · <a href="https://hardworkman.com">hardworkman.com</a></sub>
+
+---
+
+<sub>[hardworkman.com](https://hardworkman.com) · [hello@hardworkman.com](mailto:hello@hardworkman.com)</sub>
