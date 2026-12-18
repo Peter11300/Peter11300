@@ -16,7 +16,7 @@
 
 - **[InDocument-oss](https://github.com/Peter11300/InDocument-oss)** · `Next.js` `PostgreSQL` `Gemini Vision`<br />
   Open-source accounts payable & Taiwan e-invoice OCR system for independent restaurants and SMBs.<br />
-  <sub>給台灣餐飲業與小型門市的開源應付帳款看板＋拍照自動建單系統 · <a href="https://hardworkman.com">hardworkman.com</a></sub>
+  <sub>給台灣餐飲業與小型門市的開源應付帳款看板＋拍照自動建單系統 · <a href="https://indocument.hardworkman.com">indocument.hardworkman.com</a></sub>
 
 ---
 
