@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png" />
-    <img alt="Workman (@Peter11300) — Build small tools for the long road." src="assets/banner-dark.png" width="100%" />
+    <img alt="Lone Workman (@Peter11300) — Build small tools for the long road." src="assets/banner-dark.png" width="100%" />
   </picture>
 </p>
 
@@ -25,13 +25,13 @@
 ---
 
 <p align="center">
-  <a href="https://hardworkman.com">
+  <a href="https://loneworkman.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg" />
-      <img alt="Workman Logo" src="assets/logo-dark.svg" width="32" height="32" />
+      <img alt="Lone Workman Logo" src="assets/logo-dark.svg" width="32" height="32" />
     </picture>
   </a>
   <br />
-  <sub><a href="https://hardworkman.com">hardworkman.com</a> · <a href="mailto:hello@hardworkman.com">hello@hardworkman.com</a></sub>
+  <sub><a href="https://loneworkman.com">loneworkman.com</a> · <a href="mailto:hello@loneworkman.com">hello@loneworkman.com</a></sub>
 </p>
