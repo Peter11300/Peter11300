@@ -22,7 +22,15 @@
   Open-source accounts payable & Taiwan e-invoice OCR system for independent restaurants and SMBs.<br />
   <sub>給台灣餐飲與小型門市的開源應付帳款看板＋發票拍照自動建單系統 · <a href="https://indocument.hardworkman.com">indocument.hardworkman.com</a></sub>
 
----
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+    <img alt="" src="assets/divider-dark.svg" width="380" />
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://loneworkman.com">
